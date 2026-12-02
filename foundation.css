@@ -116,7 +116,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .lab-row .status{font-size:11px;color:#7d8780}
 .lab-row h3{margin:0;font-size:24px;line-height:1.2;font-weight:580}
 .lab-row p{margin:0;font-size:16px;line-height:1.67;color:#a5aea7}
-.lab-row .stack{font-size:12px;line-height:1.55;color:#808982;text-align:right}
+.lab-row .stack{font-size:12px;line-height:1.55;color:#808982;text-align:left}
 .lab-row:hover h3{color:#fff}.lab-row:hover{background:#141815}
 
 .oss-entry{display:grid;grid-template-columns:120px 135px minmax(0,1fr) 130px;gap:clamp(20px,2.2vw,30px);padding:29px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:start}
